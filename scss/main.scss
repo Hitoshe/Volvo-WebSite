@@ -1,0 +1,10 @@
+// scss/main.scss
+
+// 1. Сначала импортируем переменные
+@import "variables";
+
+// 2. Потом импортируем Bootstrap (он использует наши настройки)
+@import "bootstrap/bootstrap";
+
+// 3. В конце импортируем кастомные стили (они перебивают стили Bootstrap)
+@import "custom";
